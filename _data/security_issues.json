@@ -1,5 +1,20 @@
 [
     {
+        "date":  "2026-11-29",
+        "url":  "https://x.com/BleepinComputer/status/2126734751381823585",
+        "summary":  "College Board가 공격자들이 AI 도구로 전문가 계정 가입 페이지의 취약점을 찾아 개인정보에 접근하고 학생 비밀번호를 재설정한 데이터 침해를 확인했다고 보도"
+    },
+    {
+        "date":  "2026-11-29",
+        "url":  "https://x.com/TheHackersNews/status/2126956016810229805",
+        "summary":  "Cacti 1.2.31의 인증 없는 원격 코드 실행 제로데이(4HTTP2ROOT) 수정 패치가 모든 활성 브랜치에 병합됐으며, 1.2.32 출시 전이라도 바로 적용하라고 권고"
+    },
+    {
+        "date":  "2026-11-29",
+        "url":  "https://x.com/BleepinComputer/status/2126700948793724963",
+        "summary":  "Windows 유틸리티 Q-Dir와 DesktopOK가 침해돼 Python 기반 원격 접속 트로이목마(RAT)를 유포하는 데 악용됐다고 보도"
+    },
+    {
         "date":  "2026-11-28",
         "url":  "https://x.com/Unit42_Intel/status/2126443457895965162",
         "summary":  "Unit 42가 웹셸로 침투한 뒤 자율형 AI 에이전트에 정찰·자격증명 탈취·내부 이동을 맡긴 공격 캠페인 10여 건을 추적했다고 발표"
