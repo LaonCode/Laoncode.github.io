@@ -1,5 +1,20 @@
 [
     {
+        "date":  "2026-12-03",
+        "url":  "https://x.com/perplexity_ai/status/2128207233553186972",
+        "summary":  "Perplexity가 클라우드 자격증명을 노린 자율형 AI 에이전트의 탐색 시도를 모두 막았고, 공격자 서버를 추적해 공격받던 다른 기업 2곳을 찾았다고 발표"
+    },
+    {
+        "date":  "2026-12-03",
+        "url":  "https://x.com/dnvolz/status/2128152203898626343",
+        "summary":  "NSA·CISA·ONCD가 프런티어 AI 기업들이 일부 암호 체계에 영향을 주는 발견을 알려 왔지만 당장 광범위한 위협은 아니라는 공동성명을 냈다고 전함"
+    },
+    {
+        "date":  "2026-12-03",
+        "url":  "https://x.com/madonomori/status/2128304484472479815",
+        "summary":  "Django GeoDjango에서 원격 코드 실행으로 이어질 수 있는 Django4Shell(CVE-2026-124827)을 고친 6.1.4·6.0.11·5.2.20이 공개됐다고 보도"
+    },
+    {
         "date":  "2026-12-02",
         "url":  "https://x.com/H4ckmanac/status/2128031131022791084",
         "summary":  "랜섬웨어 조직 INC Ransom이 Accenture 미국 사업부를 침해해 고객사 문서를 포함한 35GB 이상의 파일을 빼냈다고 주장"
