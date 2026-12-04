@@ -1,5 +1,20 @@
 [
     {
+        "date":  "2026-12-04",
+        "url":  "https://x.com/TheHackersNews/status/2128546477282857008",
+        "summary":  "CODESYS Control에서 비밀번호 없이 산업용 컨트롤러를 장악할 수 있는 CVSS 9.8 결함(CVE-2026-127148)이 공개됐고, 영향 제품 26개 중 절반은 아직 패치 대기 중이다."
+    },
+    {
+        "date":  "2026-12-04",
+        "url":  "https://x.com/thecybersecguru/status/2128569609007825045",
+        "summary":  "21년 된 Linux 커널 Netfilter 결함(CVE-2026-139281)으로 조작한 IPv6 조각 패킷을 보내 상태 기반 방화벽을 우회할 수 있으며, 최신 안정 커널에서 수정됐다."
+    },
+    {
+        "date":  "2026-12-04",
+        "url":  "https://x.com/JNitterauer/status/2128606325861191853",
+        "summary":  "자체 호스팅 vBulletin에서 인증 없이 원격 코드를 실행하는 vBulletin2Shell(CVE-2026-137330) 공개 PoC가 나왔으며, 11월 Patch Level 1에서 수정됐다."
+    },
+    {
         "date":  "2026-12-03",
         "url":  "https://x.com/perplexity_ai/status/2128207233553186972",
         "summary":  "Perplexity가 클라우드 자격증명을 노린 자율형 AI 에이전트의 탐색 시도를 모두 막았고, 공격자 서버를 추적해 공격받던 다른 기업 2곳을 찾았다고 발표"
