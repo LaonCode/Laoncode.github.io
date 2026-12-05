@@ -1,5 +1,20 @@
 [
     {
+        "date":  "2026-12-05",
+        "url":  "https://x.com/dnvolz/status/2128949333886423385",
+        "summary":  "미 당국자들은 AI 해킹 도구 Artex를 쓴 중국 연계 해커를 CIA·FBI·농무부 네트워크 침입의 가장 유력한 배후로 본다고 전함(중국은 부인)"
+    },
+    {
+        "date":  "2026-12-05",
+        "url":  "https://x.com/TheHackersNews/status/2129091401728315455",
+        "summary":  "CISA가 실제 악용된 PingIDM 취약점 2건과 Azure APIM Classic 결함(CVE-2026-139934)을 KEV에 추가하고 연방기관에 12월 7일까지 패치를 지시했다고 보도"
+    },
+    {
+        "date":  "2026-12-05",
+        "url":  "https://x.com/s3np41k1r1t0/status/2128958161537179868",
+        "summary":  "PingIDM 취약점 2건과 Azure APIM Classic 결함을 발견·제보한 Ethiack 연구원의 게시물로, THN이 발견자 출처로 링크했다"
+    },
+    {
         "date":  "2026-12-04",
         "url":  "https://x.com/TheHackersNews/status/2128546477282857008",
         "summary":  "CODESYS Control에서 비밀번호 없이 산업용 컨트롤러를 장악할 수 있는 CVSS 9.8 결함(CVE-2026-127148)이 공개됐고, 영향 제품 26개 중 절반은 아직 패치 대기 중이다."
