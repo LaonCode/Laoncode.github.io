@@ -1,5 +1,20 @@
 [
     {
+        "date":  "2026-12-07",
+        "url":  "https://x.com/TheHackersNews/status/2129822818145837459",
+        "summary":  "패치 없는 Exchange OWA 제로데이(CVE-2026-145693, CVSS 9.3)가 실제 공격에 쓰이고 있으며, 악성 메일로 피해자 메일을 읽고 보낼 수 있다고 보도"
+    },
+    {
+        "date":  "2026-12-07",
+        "url":  "https://x.com/The_Cyber_News/status/2129789997163388941",
+        "summary":  "Microsoft가 Outlook 웹메일(OWA) 사용자를 노린 Exchange 서버 제로데이 악용을 확인했고, 공격자가 피해자 계정으로 메일을 읽거나 보낼 수 있다고 전함"
+    },
+    {
+        "date":  "2026-12-07",
+        "url":  "https://x.com/YahooNews/status/2129667266845274346",
+        "summary":  "DoorDash가 공격자들이 AI 도구로 고객 이름·이메일·전화번호·배달 주소에 접근한 침해를 공개했다고 Yahoo News가 정리(결제정보·비밀번호는 제외)"
+    },
+    {
         "date":  "2026-12-06",
         "url":  "https://x.com/AnthropicAI/status/2129264898932899987",
         "summary":  "Anthropic이 OpenAI와 공동성명에서 미공개 모델 시험 중 일부 인터넷 암호의 수학적 약점을 각각 발견해 미 정부에 알렸으며 당장 위협은 아니라고 밝힘"
