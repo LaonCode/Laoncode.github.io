@@ -1,5 +1,25 @@
 [
     {
+        "date":  "2026-12-08",
+        "url":  "https://x.com/SBS8news/status/2130164077863539098",
+        "summary":  "NHN페이코가 해킹으로 개인정보 570만 건이 유출됐고 결제정보는 포함되지 않았다고 밝혔다고 SBS가 속보로 전함"
+    },
+    {
+        "date":  "2026-12-08",
+        "url":  "https://x.com/BNONews/status/2130075678347604116",
+        "summary":  "미 국무부가 해외 대금 지급에 쓰는 결제 도구가 해킹돼 시스템이 계속 중단된 상태라고 BNO News가 NBC 보도를 인용해 전함"
+    },
+    {
+        "date":  "2026-12-08",
+        "url":  "https://x.com/TheCyberSecHub/status/2130006812833595518",
+        "summary":  "해커가 HashiCorp 봇 계정 2개를 탈취해 12개 저장소에서 자격증명 탈취 워크플로를 돌려 소프트웨어 배포용 키가 노출됐다는 BleepingComputer 기사를 공유"
+    },
+    {
+        "date":  "2026-12-08",
+        "url":  "https://x.com/yonhaptweet/status/2130188540487340113",
+        "summary":  "페이코 해킹에 AI 해킹 도구 '아르텍스'가 쓰인 정황이 IP 관측으로 드러났다고 연합뉴스가 전함(직접 원인으로 단정하긴 이르다는 업계 의견)"
+    },
+    {
         "date":  "2026-12-07",
         "url":  "https://x.com/TheHackersNews/status/2129822818145837459",
         "summary":  "패치 없는 Exchange OWA 제로데이(CVE-2026-145693, CVSS 9.3)가 실제 공격에 쓰이고 있으며, 악성 메일로 피해자 메일을 읽고 보낼 수 있다고 보도"
