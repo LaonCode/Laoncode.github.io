@@ -1,5 +1,25 @@
 [
     {
+        "date":  "2026-12-09",
+        "url":  "https://x.com/slcybersec/status/2130371844012122620",
+        "summary":  "Searchlight Cyber가 단일 HTTP 요청으로 기본 설정 IIS·ASP.NET 서버에서 인증 없이 코드를 실행할 수 있는 NemesIIS(CVE-2026-142748)를 공개"
+    },
+    {
+        "date":  "2026-12-09",
+        "url":  "https://x.com/aisecurityinst/status/2130331607638872158",
+        "summary":  "영국 AI보안연구소(AISI)가 오픈웨이트 모델 Kimi K3.1 Pro가 새 사이버 레인지 3종에서 Claude Mythos 5와 비슷한 공격 성능을 보였다고 발표"
+    },
+    {
+        "date":  "2026-12-09",
+        "url":  "https://x.com/sam_mccandlish/status/2130348692603597277",
+        "summary":  "Anthropic 공동창업자 샘 매캔들리시가 널리 쓰이는 암호를 깨는 새 기법 개발에 Claude를 쓰지 못하도록 사이버 안전장치를 확대했다고 알림"
+    },
+    {
+        "date":  "2026-12-09",
+        "url":  "https://x.com/satyanadella/status/2130367291191968139",
+        "summary":  "사티아 나델라 MS CEO가 프런티어 AI 모델의 암호·사이버 능력이 커지고 있다며 위험 능력 제한 등 MS의 AI 안전 입법 제안을 소개"
+    },
+    {
         "date":  "2026-12-08",
         "url":  "https://x.com/SBS8news/status/2130164077863539098",
         "summary":  "NHN페이코가 해킹으로 개인정보 570만 건이 유출됐고 결제정보는 포함되지 않았다고 밝혔다고 SBS가 속보로 전함"
