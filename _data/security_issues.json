@@ -1,6 +1,11 @@
 [
     {
         "date":  "2026-12-10",
+        "url":  "https://x.com/GreyNoiseIO/status/2130708719487078509",
+        "summary":  "GreyNoise가 단일 조작 URL로 ASP.NET이 컴파일하는 페이지에 코드를 넣는 NemesIIS(CVE-2026-142748, CVSS 9.8) 악용 시도를 감시하고 있다고 밝힘"
+    },
+    {
+        "date":  "2026-12-10",
         "url":  "https://x.com/CrowdStrike/status/2130827023559901265",
         "summary":  "CrowdStrike가 NemesIIS(CVE-2026-142748) 전 세계 악용에 대응 중이며, 공격자들이 ASP.NET 머신 키를 수집해 패치 후에도 접근을 유지하고 있다고 경고"
     },
