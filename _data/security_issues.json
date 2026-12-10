@@ -1,5 +1,20 @@
 [
     {
+        "date":  "2026-12-10",
+        "url":  "https://x.com/CrowdStrike/status/2130827023559901265",
+        "summary":  "CrowdStrike가 NemesIIS(CVE-2026-142748) 전 세계 악용에 대응 중이며, 공격자들이 ASP.NET 머신 키를 수집해 패치 후에도 접근을 유지하고 있다고 경고"
+    },
+    {
+        "date":  "2026-12-10",
+        "url":  "https://x.com/IntCyberDigest/status/2130858792845987918",
+        "summary":  "HashiCorp가 HCP Terraform 내부 침입자를 발견해 서비스를 중단했고, 나흘 전엔 봇 계정 2개 탈취로 빌드 비밀이 유출됐다고 International Cyber Digest가 전함"
+    },
+    {
+        "date":  "2026-12-10",
+        "url":  "https://x.com/Sophos/status/2130778274770944106",
+        "summary":  "Sophos가 MS 패치 공개 하루도 안 돼 NemesIIS 악용이 시작됐으며, 전 세계 149개 조직의 서버 180대 이상에서 공격 활동을 관측했다고 밝힘"
+    },
+    {
         "date":  "2026-12-09",
         "url":  "https://x.com/slcybersec/status/2130371844012122620",
         "summary":  "Searchlight Cyber가 단일 HTTP 요청으로 기본 설정 IIS·ASP.NET 서버에서 인증 없이 코드를 실행할 수 있는 NemesIIS(CVE-2026-142748)를 공개"
