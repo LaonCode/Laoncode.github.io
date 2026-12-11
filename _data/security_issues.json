@@ -1,5 +1,10 @@
 [
     {
+        "date":  "2026-12-11",
+        "url":  "https://x.com/HuntressLabs/status/2131089306580099076",
+        "summary":  "Huntress가 NemesIIS(CVE-2026-142748) 피해가 2,863개 조직의 호스트 3,157대로 늘었다며 웹셸 설치와 ASP.NET 머신 키 탈취를 경고"
+    },
+    {
         "date":  "2026-12-10",
         "url":  "https://x.com/GreyNoiseIO/status/2130708719487078509",
         "summary":  "GreyNoise가 단일 조작 URL로 ASP.NET이 컴파일하는 페이지에 코드를 넣는 NemesIIS(CVE-2026-142748, CVSS 9.8) 악용 시도를 감시하고 있다고 밝힘"
