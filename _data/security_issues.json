@@ -1,5 +1,20 @@
 [
     {
+        "date":  "2026-12-12",
+        "url":  "https://x.com/SkyNews/status/2131665001563705779",
+        "summary":  "Jet2가 데이터 유출로 승객 약 7만5천 명이 피해를 입었다고 밝혔다고 Sky News가 속보로 전함. Ryanair와 같은 결제대행사 APEXX 침해라는 보도"
+    },
+    {
+        "date":  "2026-12-12",
+        "url":  "https://x.com/adrianweckler/status/2131496080961618386",
+        "summary":  "Premier Inn이 고객 이름·연락처·예약번호·투숙일·예약 호텔 위치가 노출됐다고 알리며 업계 전반의 피싱 공격 탓이라고 했다고 아일랜드 기자 Adrian Weckler가 전함"
+    },
+    {
+        "date":  "2026-12-12",
+        "url":  "https://x.com/BleepinComputer/status/2131471259347071186",
+        "summary":  "Logitech이 '보안 유지보수'로 Harmony 클라우드를 12월 9일부터 내려 TV 리모컨이 며칠째 작동하지 않는다고 BleepingComputer가 전함(NemesIIS 관련성은 미확인)"
+    },
+    {
         "date":  "2026-12-11",
         "url":  "https://x.com/HuntressLabs/status/2131089306580099076",
         "summary":  "Huntress가 NemesIIS(CVE-2026-142748) 피해가 2,863개 조직의 호스트 3,157대로 늘었다며 웹셸 설치와 ASP.NET 머신 키 탈취를 경고"
