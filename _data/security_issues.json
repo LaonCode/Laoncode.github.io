@@ -1,5 +1,20 @@
 [
     {
+        "date":  "2026-12-17",
+        "url":  "https://x.com/Google/status/2133231118652473750",
+        "summary":  "Google이 사이버 방어용 프런티어 모델 'Gemini Titanium'을 공개하고, 추가 심사를 거친 파트너에게만 새 등급 Fairwind Beacon으로 제공한다고 밝힘"
+    },
+    {
+        "date":  "2026-12-17",
+        "url":  "https://x.com/TheHackersNews/status/2133274154493489300",
+        "summary":  "Cisco ASA·FTD VPN 취약점(CVE-2026-131524, CVSS 10.0)이 로그인 없이 root 권한 코드 실행에 악용되고 있다고 The Hacker News가 전함"
+    },
+    {
+        "date":  "2026-12-17",
+        "url":  "https://x.com/TheHackersNews/status/2133246732008149414",
+        "summary":  "독일 BSI가 저가 안드로이드 태블릿 펌웨어 백도어 Keenadu의 통신을 가로채 감염 기기에 직접 경고 팝업을 띄우기 시작했다고 The Hacker News가 전함"
+    },
+    {
         "date":  "2026-12-16",
         "url":  "https://x.com/TheHackersNews/status/2133184452633514146",
         "summary":  "Redis 엔지니어 2명의 GitHub 계정이 탈취돼 저장소 9곳에 시크릿 탈취 워크플로가 심어졌고 리눅스 패키지 서명키가 표적이 됐다고 The Hacker News가 전함. 키 탈취는 미확인"
