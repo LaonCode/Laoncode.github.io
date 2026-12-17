@@ -6,7 +6,7 @@ categories: ["블로그/기술문서/리서치"]
 tags: ["Knights Frontier", "OWASP", "OWASP Top 10", "A03", "공급망 보안"]
 permalink: "/entry/OWASP-Top-10-보안-동향-분석-Knights-Frontier/"
 legacy_url: "https://spactcodes.tistory.com/entry/OWASP-Top-10-%EB%B3%B4%EC%95%88-%EB%8F%99%ED%96%A5-%EB%B6%84%EC%84%9D-Knights-Frontier"
-image: "/assets/images/posts/owasp-a03-mealkit.webp"
+image: "/assets/images/posts/owasp-a03.png"
 ---
 
 {% raw %}
