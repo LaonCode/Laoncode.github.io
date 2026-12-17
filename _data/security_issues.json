@@ -1,5 +1,20 @@
 [
     {
+        "date":  "2026-12-16",
+        "url":  "https://x.com/TheHackersNews/status/2133184452633514146",
+        "summary":  "Redis 엔지니어 2명의 GitHub 계정이 탈취돼 저장소 9곳에 시크릿 탈취 워크플로가 심어졌고 리눅스 패키지 서명키가 표적이 됐다고 The Hacker News가 전함. 키 탈취는 미확인"
+    },
+    {
+        "date":  "2026-12-16",
+        "url":  "https://x.com/The_Cyber_News/status/2133027995451555932",
+        "summary":  "CISA가 로그인 없이 인증을 우회하는 VMware vCenter 취약점(CVE-2026-123903, CVSS 9.8)이 공격에 악용 중이라고 경고했다고 Cyber Security News가 전함"
+    },
+    {
+        "date":  "2026-12-16",
+        "url":  "https://x.com/The_Cyber_News/status/2132906036646334500",
+        "summary":  "Trend Micro가 NemesIIS(CVE-2026-142748) 악용으로 서버 한 대에서 파트너 포털 고객명·이메일·비밀번호가 유출됐다고 밝혔다고 Cyber Security News가 전함"
+    },
+    {
         "date":  "2026-12-15",
         "url":  "https://x.com/esetresearch/status/2132531261348487376",
         "summary":  "ESET Research가 NemesIIS(CVE-2026-142748)를 스스로 악용·전파하며 IIS 서버를 감염시키는 웜 'NemesIIS Autohunt'를 발견했다고 밝힘"
