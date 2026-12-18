@@ -1,5 +1,20 @@
 [
     {
+        "date":  "2026-12-18",
+        "url":  "https://x.com/TheHackersNews/status/2133582403809722685",
+        "summary":  "PHP가 지원 버전 전체에서 취약점 15건(치명적 5건)을 고쳤고, 20년 넘은 mod_php 취약점 2건은 Apache 환경에서 명령 실행이 시연됐다고 The Hacker News가 전함"
+    },
+    {
+        "date":  "2026-12-18",
+        "url":  "https://x.com/TheHackersNews/status/2133812004527726856",
+        "summary":  "1Password 침해가 가짜 LinkedIn 면접의 악성 코딩 과제로 시작돼 GitHub 자격증명 탈취·운영 코드 변조로 이어졌고 암호화 볼트 유출은 없었다고 The Hacker News가 전함"
+    },
+    {
+        "date":  "2026-12-18",
+        "url":  "https://x.com/ReutersLegal/status/2133601875362451875",
+        "summary":  "Citizen Lab이 스파이웨어 업체 Candiru가 친구 요청을 악용하는 안드로이드 WeChat 무클릭 익스플로잇(현재 패치됨)을 만든 것으로 보인다고 밝혔다고 Reuters가 전함"
+    },
+    {
         "date":  "2026-12-17",
         "url":  "https://x.com/Google/status/2133231118652473750",
         "summary":  "Google이 사이버 방어용 프런티어 모델 'Gemini Titanium'을 공개하고, 추가 심사를 거친 파트너에게만 새 등급 Fairwind Beacon으로 제공한다고 밝힘"
