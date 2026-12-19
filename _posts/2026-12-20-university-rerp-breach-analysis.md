@@ -6,7 +6,7 @@ categories: ["블로그/기술문서/리서치"]
 tags: ["Knights Frontier", "대학 해킹", "rERP", "침해사고", "개인정보 유출"]
 permalink: "/entry/국내-대학-연쇄-해킹-분석-Knights-Frontier/"
 legacy_url: "https://spactcodes.tistory.com/entry/%EA%B5%AD%EB%82%B4-%EB%8C%80%ED%95%99-%EC%97%B0%EC%87%84-%ED%95%B4%ED%82%B9-%EB%B6%84%EC%84%9D-Knights-Frontier"
-image: "/assets/images/posts/univ-rerp-breach-boannews-headline.webp"
+image: "/assets/images/posts/univ-rerp.png"
 ---
 
 {% raw %}
