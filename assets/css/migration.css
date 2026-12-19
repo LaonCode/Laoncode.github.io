@@ -176,3 +176,38 @@ button,a{-webkit-tap-highlight-color:rgba(60,140,255,.12)}
 #sidebar .box-category .category-toggle:hover{background:rgba(60,140,255,.12)}
 #sidebar .category-folder-static{display:inline-flex;align-items:center;justify-content:center;width:16px;flex:0 0 16px;color:var(--neon-blue)}
 #sidebar .box-category .link_tit .category-folder-static{margin-right:8px}
+
+/* ===== Dark mode fixes for imported/designed posts (2026-12-19) ===== */
+/* The skin forces every inline-coloured element to --text-main in dark mode.
+   Colours written with theme variables already adapt, so give them back. */
+html[data-theme="dark"] #article-view [style*="color: var(--neon-blue,"],html[data-theme="dark"] #article-view [style*="color:var(--neon-blue,"]{color:var(--neon-blue-bright)!important}
+html[data-theme="dark"] #article-view [style*="color: var(--neon-blue-deep"],html[data-theme="dark"] #article-view [style*="color:var(--neon-blue-deep"]{color:var(--neon-blue-deep)!important}
+html[data-theme="dark"] #article-view [style*="color: var(--neon-accent"],html[data-theme="dark"] #article-view [style*="color:var(--neon-accent"]{color:#a48bff!important}
+html[data-theme="dark"] #article-view [style*="color: var(--text-dim"],html[data-theme="dark"] #article-view [style*="color:var(--text-dim"]{color:var(--text-dim)!important}
+html[data-theme="dark"] #article-view [style*="color: var(--text-main"],html[data-theme="dark"] #article-view [style*="color:var(--text-main"]{color:var(--text-main)!important}
+html[data-theme="dark"] #article-view a[style*="color: inherit"],html[data-theme="dark"] #article-view a[style*="color:inherit"]{color:inherit!important}
+html[data-theme="dark"] #article-view [style*="color: #ee2323"],html[data-theme="dark"] #article-view [style*="color:#ee2323"]{color:#ff6b6b!important}
+
+/* Editor table styles (style4~15) paint light rows and headers; on the dark page
+   the light text on them disappeared. Use dark-friendly tints instead. */
+html[data-theme="dark"] #article-view table{border-color:var(--border-dim)}
+html[data-theme="dark"] #article-view table td,html[data-theme="dark"] #article-view table th{border-color:var(--border-dim)!important}
+html[data-theme="dark"] #article-view table[data-ke-style] td{background-color:transparent!important;color:var(--text-main)!important}
+html[data-theme="dark"] #article-view table[data-ke-style='style4'] tr:nth-child(2n) td,html[data-theme="dark"] #article-view table[data-ke-style='style5'] tr:nth-child(2n) td,html[data-theme="dark"] #article-view table[data-ke-style='style6'] tr:nth-child(2n) td,html[data-theme="dark"] #article-view table[data-ke-style='style7'] tr:nth-child(2n) td,html[data-theme="dark"] #article-view table[data-ke-style='style12'] tr:nth-child(odd) td,html[data-theme="dark"] #article-view table[data-ke-style='style13'] tr:nth-child(odd) td,html[data-theme="dark"] #article-view table[data-ke-style='style14'] tr:nth-child(odd) td,html[data-theme="dark"] #article-view table[data-ke-style='style15'] tr:nth-child(odd) td{background-color:rgba(255,255,255,.035)!important}
+html[data-theme="dark"] #article-view table[data-ke-style='style12'] tr td:first-child,html[data-theme="dark"] #article-view table[data-ke-style='style13'] tr td:first-child,html[data-theme="dark"] #article-view table[data-ke-style='style14'] tr td:first-child,html[data-theme="dark"] #article-view table[data-ke-style='style15'] tr td:first-child{background-color:rgba(255,255,255,.06)!important}
+html[data-theme="dark"] #article-view table[data-ke-style='style12'] tr:first-child td,html[data-theme="dark"] #article-view table[data-ke-style='style13'] tr:first-child td,html[data-theme="dark"] #article-view table[data-ke-style='style14'] tr:first-child td,html[data-theme="dark"] #article-view table[data-ke-style='style15'] tr:first-child td{background-color:rgba(47,155,255,.16)!important;border-color:var(--border-strong)!important;color:var(--text-main)!important}
+html[data-theme="dark"] #article-view table[data-ke-style] td *{color:inherit}
+
+/* Transparent SVG diagrams draw dark lines that vanish on the dark page. */
+html[data-theme="dark"] #article-view img[src$=".svg"]{background:#fff;border-radius:6px;padding:6px}
+
+/* Footnotes and references: the skin makes post links inline-block, so they
+   inherited the hanging indent (-2em) and slid over the text before them. */
+#article-view a{text-indent:0}
+#article-view p[id^="fn-"] a:not(.link-preview),#article-view p[style*="text-indent"] a:not(.link-preview){display:inline}
+
+/* Small blue/grey labels (category counts, calendar, dates, link-preview titles)
+   were too faint on the dark background. Brighten the accent only in dark mode,
+   and keep text readable where the accent is used as a fill. */
+html[data-theme="dark"]{--neon-blue:#2f9bff;--text-mute:#8291aa}
+html[data-theme="dark"] .area-paging .selected,html[data-theme="dark"] .area-protected button{color:#06101f!important}
