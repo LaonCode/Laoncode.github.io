@@ -6,7 +6,7 @@ categories: ["블로그/기술문서/리서치"]
 tags: ["Knights Frontier", "NHN클라우드", "침해사고", "클라우드 보안", "GPU 드라이버"]
 permalink: "/entry/NHN-Cloud-보안-침해사고-분석-Knights-Frontier/"
 legacy_url: "https://spactcodes.tistory.com/entry/NHN-Cloud-%EB%B3%B4%EC%95%88-%EC%B9%A8%ED%95%B4%EC%82%AC%EA%B3%A0-%EB%B6%84%EC%84%9D-Knights-Frontier"
-image: "/assets/images/posts/nhn-cloud-breach-notice-nhncloud.webp"
+image: "/assets/images/posts/nhn-cloud.png"
 ---
 
 {% raw %}
