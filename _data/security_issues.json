@@ -1,5 +1,20 @@
 [
     {
+        "date":  "2026-12-19",
+        "url":  "https://x.com/AlexMartin/status/2133948064251400439",
+        "summary":  "영국 국세청(HMRC)이 알고도 패치하지 않은 WebLogic 취약점(CVE-2017-10271)으로 850만 명의 이름·주소가 유출됐지만 피해자에게 알리지 않았다고 The Record가 전함"
+    },
+    {
+        "date":  "2026-12-19",
+        "url":  "https://x.com/CoinbaseSupport/status/2133959752283492512",
+        "summary":  "Coinbase가 신원확인 업체 AU10TIX에서 일부 고객 데이터가 관련된 보안 사고가 발생해 해당 고객에게 통지했으며, 사고는 AU10TIX 시스템에 한정됐다고 밝힘"
+    },
+    {
+        "date":  "2026-12-19",
+        "url":  "https://x.com/DarkWebInformer/status/2133959957670203764",
+        "summary":  "영국 백화점 Fenwick이 로열티·주문 처리를 맡은 외부 업체 Yotpo의 침해 통보(12월 13일)를 받고 고객에게 데이터 유출을 알렸다고 Dark Web Informer가 전함"
+    },
+    {
         "date":  "2026-12-18",
         "url":  "https://x.com/TheHackersNews/status/2133582403809722685",
         "summary":  "PHP가 지원 버전 전체에서 취약점 15건(치명적 5건)을 고쳤고, 20년 넘은 mod_php 취약점 2건은 Apache 환경에서 명령 실행이 시연됐다고 The Hacker News가 전함"
