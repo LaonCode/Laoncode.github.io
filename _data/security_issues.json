@@ -1,5 +1,20 @@
 [
     {
+        "date":  "2026-12-20",
+        "url":  "https://x.com/IndiaToday/status/2134492929406435509",
+        "summary":  "Bank of Maharashtra가 사이버 사고를 공시했고, 12월 14~17일 BCCI 등 계좌에서 92.54크로르 루피가 빠져나간 의혹을 푸네 경찰이 수사 중이라고 India Today가 전함"
+    },
+    {
+        "date":  "2026-12-20",
+        "url":  "https://x.com/koreatimescokr/status/2134512459872707050",
+        "summary":  "황정아 의원이 받은 KISA 자료 기준 12월 1~15일 국내 대기업 침해사고 신고가 68건으로 지난해 같은 기간(7건)의 약 10배로 늘었다고 The Korea Times가 전함"
+    },
+    {
+        "date":  "2026-12-20",
+        "url":  "https://x.com/yousukezan/status/2134481307371773990",
+        "summary":  "일본 가전 유통사 노지마가 사내 데이터 분석용 시스템 무단 접속으로 노지마모바일 회원 이메일·생년월일 등 최대 약 1,848만 건이 유출됐다고 밝혔다고 ITmedia NEWS가 전함"
+    },
+    {
         "date":  "2026-12-19",
         "url":  "https://x.com/AlexMartin/status/2133948064251400439",
         "summary":  "영국 국세청(HMRC)이 알고도 패치하지 않은 WebLogic 취약점(CVE-2017-10271)으로 850만 명의 이름·주소가 유출됐지만 피해자에게 알리지 않았다고 The Record가 전함"
