@@ -6,7 +6,7 @@ categories: ["블로그/기술문서/리서치"]
 tags: ["Knights Frontier", "PHP2Shell", "PHP", "원격 코드 실행", "취약점"]
 permalink: "/entry/PHP2Shell-사건-분석-Knights-Frontier/"
 legacy_url: "https://spactcodes.tistory.com/entry/PHP2Shell-%EC%82%AC%EA%B1%B4-%EB%B6%84%EC%84%9D-Knights-Frontier"
-image: "/assets/images/posts/php2shell-php-security-advisory.webp"
+image: "/assets/images/posts/PHP2Shell.png"
 ---
 
 {% raw %}
