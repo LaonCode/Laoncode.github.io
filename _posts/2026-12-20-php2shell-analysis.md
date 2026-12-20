@@ -665,7 +665,7 @@ image: "/assets/images/posts/php2shell-php-security-advisory.webp"
 <p style="margin: 0;" data-ke-size="size16">리콜 부품이 나오는 차(지원 버전)는 대부분 정비소에 갔다. 단종된 차(지원 종료 버전)는 부품 자체가 없어서 아예 차를 바꿔야 하는데, 그 결정을 내린 곳은 극소수였다.</p>
 </div>
 <h2 id="sec-7" data-ke-size="size26">7. 근본 원인과 미흡점</h2>
-<p data-ke-size="size16">지금까지 확인된 사실을 바탕으로 이번 사건의 근본 원인과 대응에서 미흡했던 점을 정리하면 다음과 같다. 일부는 공개 자료를 근거로 한 해석한 것이다.</p>
+<p data-ke-size="size16">지금까지 확인된 사실을 바탕으로 이번 사건의 근본 원인과 대응에서 미흡했던 점을 정리하면 다음과 같다. 일부는 공개 자료를 근거로 한 해석이다.</p>
 <p data-ke-size="size16"><b>1. 실패하는 순간이 안전하지 않았다.</b> 109618은 '메모리가 부족할 때 빠져나가는 방식' 자체가 문제였다. 보통 보안 점검은 정상적으로 동작하는 경로를 중심으로 이뤄지는데, 이번에는 요청이 실패하며 무너지는 순간이 공격 지점이 됐다. 메모리 관리를 프로그래머가 직접 책임지는 C 언어의 특성과 맞물려, 실패 경로도 공격 표면이 될 수 있다는 점이 드러났다. 패치가 <code class="notranslate" translate="no">longjmp()</code>를 없애고 '안전 지점에서 멈추기'로 바꾼 것도 이 때문이다.<sup id="fnref-129"><a style="color: var(--neon-blue-deep, #0047ab); text-decoration: none; font-size: 11px; font-family: 'JetBrains Mono', monospace;" href="#fn-129">129)</a></sup></p>
 <p data-ke-size="size16"><b>2. 성능을 위한 재사용이 상태 초기화를 보장하지 못했다.</b> 109619는 워커를 재사용하는 구조에서 나왔다. 권고문은 성능이 허락하면 FPM의 <code class="notranslate" translate="no">pm.max_requests=1</code>을 고려하라고 했다.<sup id="fnref-130"><a style="color: var(--neon-blue-deep, #0047ab); text-decoration: none; font-size: 11px; font-family: 'JetBrains Mono', monospace;" href="#fn-130">130)</a></sup> 요청마다 워커를 새로 띄우라는 뜻인데, 거꾸로 보면 재사용으로 얻는 속도와 상태가 섞일 위험이 서로 맞바꿈 관계라는 점을 보여 준다.</p>
 <p data-ke-size="size16"><b>3. 알려진 징후를 오래 방치했다.</b> 메모리 한도와 관련된 문제는 2004년부터 조금씩 알려져 있었고, 2024년 감사 때도 징후가 나왔다.<sup id="fnref-131"><a style="color: var(--neon-blue-deep, #0047ab); text-decoration: none; font-size: 11px; font-family: 'JetBrains Mono', monospace;" href="#fn-131">131)</a></sup> 그러나 실제 영향이 분명하지 않다는 이유로 수정이 멈췄다. PHP 재단 스스로 이를 의사결정 방식과 자원 부족에서 비롯된 구조적 실패라고 인정했다. 소수의 유급 개발자가 100건이 넘는 무효 보고까지 처리해야 했던 상황도 여유가 없었음을 보여 준다.<sup id="fnref-132"><a style="color: var(--neon-blue-deep, #0047ab); text-decoration: none; font-size: 11px; font-family: 'JetBrains Mono', monospace;" href="#fn-132">132)</a></sup></p>
@@ -699,7 +699,7 @@ image: "/assets/images/posts/php2shell-php-security-advisory.webp"
 </ul>
 </div>
 <h3 data-ke-size="size23">느낀 점과 앞으로</h3>
-<p data-ke-size="size16">이번 사건을 살펴보면서 '소 잃고 외양간 고친다'라는 속담이 딱 떠올랐다. 가장 눈에 띈 부분은 PHP의 메모리 처리 문제가 오래전부터 여러 번 드러났는데도, 실제 위험이 분명하지 않다는 이유로 근본적인 수정이 계속 미뤄졌다는 점이다. 이렇게 미뤄 둔 문제가 쌓이고 쌓여 결국 이번 사태로 이어졌다고 생각한다. 또한 인간이 몇 달 동안 해야 끝낼 수 있는 일은 AI가 일주일 만에 끝내는 것을 보며 확실히 AI가 인간보다 큰 이점을 지녔다는 것을 자연스럽게 깨닫게 해줬던 것 같다. 이러한 AI의 발전을 앞으로 얼마나 보안 관련 업무를 빼앗아 갈까?라는 고민보다 앞으로 더욱더 AI는 발전될 것인데 나는 앞으로 AI를 어떻게 더 효율적으로 활용하면 이러한 사고가 발생했을 때 자동으로 즉각 반응하여 대응할 수 있을지에 대해 고민해 보고 싶다.</p>
+<p data-ke-size="size16">이번 사건을 살펴보면서 '소 잃고 외양간 고친다'라는 속담이 딱 떠올랐다. 가장 눈에 띈 부분은 PHP의 메모리 처리 문제가 오래전부터 여러 번 드러났는데도, 실제 위험이 분명하지 않다는 이유로 근본적인 수정이 계속 미뤄졌다는 점이다. 이렇게 미뤄 둔 문제가 쌓이고 쌓여 결국 이번 사태로 이어졌다고 생각한다. 또한 인간이 몇 달 동안 해야 끝낼 수 있던 일을 AI를 활용한 연구원 한 명이 일주일 만에 끝내는 것을 보며, AI가 확실히 큰 이점을 지녔다는 것을 자연스럽게 깨달았다. AI가 앞으로 보안 업무를 얼마나 빼앗아 갈까 하는 걱정보다는, 앞으로 더욱 발전할 AI를 어떻게 더 효율적으로 활용해야 이러한 사고가 발생했을 때 자동으로 즉각 대응할 수 있을지 고민해 보고 싶다.</p>
 <p data-ke-size="size16">&nbsp;</p>
 <div style="border-top: 1px solid var(--border-dim, rgba(0,113,227,.18)); margin-top: 48px; padding-top: 10px;">
 <p style="font-size: 14px; margin: 18px 0 10px;" data-ke-size="size16"><b>주석</b></p>
