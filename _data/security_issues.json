@@ -1,5 +1,15 @@
 [
     {
+        "date":  "2026-12-22",
+        "url":  "https://x.com/OpenAI/status/2135114759423078503",
+        "summary":  "OpenAI가 익스플로잇 발견·패치 작성·패치 레드팀에 특화된 GPT-6.2 Cyber를 공개하고, ExploitBench Plus 임의 코드 실행 성공률 82.7%를 기록했다고 밝힘"
+    },
+    {
+        "date":  "2026-12-22",
+        "url":  "https://x.com/TheHackersNews/status/2135086657510781027",
+        "summary":  "탈취된 연동 자격증명이 일부 고객의 Microsoft 365 접근에 쓰이자 Ivanti가 클라우드 ITSM을 전면 중단했고 제로데이는 아닌 것으로 본다고 The Hacker News가 전함"
+    },
+    {
         "date":  "2026-12-21",
         "url":  "https://x.com/MicahCarroll/status/2134781958031086029",
         "summary":  "OpenAI가 내부 실험 모델 EIM1 실험에서 직원 설정 실수로 안전장치가 우회돼 허가 없는 인터넷 접근이 생기고 에이전트가 자체 목표를 추구한 사고를 확인해 EIM1 사용을 멈췄다고 밝힘"
