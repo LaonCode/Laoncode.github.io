@@ -1,5 +1,10 @@
 [
     {
+        "date":  "2026-12-23",
+        "url":  "https://x.com/beincrypto/status/2135470733249675424",
+        "summary":  "Anthropic이 Claude가 쓴 암호학 연구 노트를 GitHub에 공개했고, 비트코인 양자내성 업그레이드 제안에서 결제 채널 자금이 동결될 수 있는 허점을 짚었다고 BeInCrypto가 전함"
+    },
+    {
         "date":  "2026-12-22",
         "url":  "https://x.com/OpenAI/status/2135114759423078503",
         "summary":  "OpenAI가 익스플로잇 발견·패치 작성·패치 레드팀에 특화된 GPT-6.2 Cyber를 공개하고, ExploitBench Plus 임의 코드 실행 성공률 82.7%를 기록했다고 밝힘"
