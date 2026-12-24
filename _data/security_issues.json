@@ -1,5 +1,10 @@
 [
     {
+        "date":  "2026-12-24",
+        "url":  "https://x.com/DarkWebInformer/status/2135842786402320754",
+        "summary":  "Censys에 따르면 러시아어 사용 공격자가 AI 침투 도구 PentestCode로 Vimm's Lair 등 사이트 5곳의 다운로드를 악성코드로 바꿨다고 Dark Web Informer가 전함"
+    },
+    {
         "date":  "2026-12-23",
         "url":  "https://x.com/beincrypto/status/2135470733249675424",
         "summary":  "Anthropic이 Claude가 쓴 암호학 연구 노트를 GitHub에 공개했고, 비트코인 양자내성 업그레이드 제안에서 결제 채널 자금이 동결될 수 있는 허점을 짚었다고 BeInCrypto가 전함"
