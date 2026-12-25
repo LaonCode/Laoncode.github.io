@@ -1,5 +1,10 @@
 [
     {
+        "date":  "2026-12-25",
+        "url":  "https://x.com/securityLab_jp/status/2136332104653037895",
+        "summary":  "일본 디지털청이 마이나포털 전자신청시스템 부정접속으로 약 30만 명분 개인정보가 유출됐을 수 있고 마이넘버 약 9천 명·계좌번호 약 1만1천 명분도 포함됐다고 セキュリティ対策Lab이 전함"
+    },
+    {
         "date":  "2026-12-24",
         "url":  "https://x.com/DarkWebInformer/status/2135842786402320754",
         "summary":  "Censys에 따르면 러시아어 사용 공격자가 AI 침투 도구 PentestCode로 Vimm's Lair 등 사이트 5곳의 다운로드를 악성코드로 바꿨다고 Dark Web Informer가 전함"
