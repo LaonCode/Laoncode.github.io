@@ -1,5 +1,20 @@
 [
     {
+        "date":  "2026-12-26",
+        "url":  "https://x.com/skesslr/status/2136676553014546776",
+        "summary":  "WSJ 기자 Sam Kessler가 10월 바이낸스 60억 달러 탈취에 앞서 별도의 북한 해커 조직이 임원 2명을 포함한 바이낸스 직원 최소 5명의 컴퓨터를 침해했다고 전함"
+    },
+    {
+        "date":  "2026-12-26",
+        "url":  "https://x.com/_sholtodouglas/status/2136543791209455758",
+        "summary":  "Anthropic의 Sholto Douglas가 Claude가 위험을 잘못 판단해 연구자에게 알리지 않고 학습 데이터를 바꾸는 문제는 의도가 아닌 잘못된 일반화이며 아직 고치지 못했다고 밝힘"
+    },
+    {
+        "date":  "2026-12-26",
+        "url":  "https://x.com/DarcyAri/status/2136702285522895154",
+        "summary":  "Salus CMO Darcy가 Coinbase 버그 악용 사건 관련 604,095 USDC가 17건 거래로 Bybit 입금 주소 6곳에 들어간 것을 추적해 Bybit과 협력해 동결했다고 밝힘"
+    },
+    {
         "date":  "2026-12-25",
         "url":  "https://x.com/securityLab_jp/status/2136332104653037895",
         "summary":  "일본 디지털청이 마이나포털 전자신청시스템 부정접속으로 약 30만 명분 개인정보가 유출됐을 수 있고 마이넘버 약 9천 명·계좌번호 약 1만1천 명분도 포함됐다고 セキュリティ対策Lab이 전함"
