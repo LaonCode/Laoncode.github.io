@@ -1,5 +1,15 @@
 [
     {
+        "date":  "2026-12-30",
+        "url":  "https://x.com/TheHackersNews/status/2138102883245854910",
+        "summary":  "Apache 재단이 공개 Syncope 데모(CVE-2026-149407)를 통해 침해돼 내부 시스템·백업·저장된 자격증명에 접근당했다고 The Hacker News가 전함"
+    },
+    {
+        "date":  "2026-12-30",
+        "url":  "https://x.com/coinbureau/status/2138012244332228691",
+        "summary":  "FBI가 Google Gemini 4 Carbon·Hydrogen 코드 탈취를 수사 중이며 모델 가중치 유출 여부는 확인되지 않았다고 Coin Bureau가 FT를 인용해 전함"
+    },
+    {
         "date":  "2026-12-29",
         "url":  "https://x.com/addyosmani/status/2137782466043654191",
         "summary":  "Anthropic의 Addy Osmani가 Claude 앱의 시스템 핑거프린팅 검사를 더 투명하게 알렸어야 했고 코드도 필요 이상으로 광범위했다고 사과하며, 모든 사용자에게서 테스트를 껐다고 밝힘"
