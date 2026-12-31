@@ -1,5 +1,20 @@
 [
     {
+        "date":  "2026-12-31",
+        "url":  "https://x.com/ddimolfetta/status/2138395086085869691",
+        "summary":  "미 당국이 AI 연구소들의 발견으로 위험해진 DSA, 폐기된 Diffie-Hellman 그룹, 페어링 기반 타원곡선 암호에 즉시 조치를 촉구했다고 David DiMolfetta 기자가 전함"
+    },
+    {
+        "date":  "2026-12-31",
+        "url":  "https://x.com/Zoho/status/2138343369256706460",
+        "summary":  "Zoho가 사회공학 공격으로 직원 계정 2개가 탈취돼 연락처·구독·청구 등 고객 정보가 복사됐지만, Zoho 앱에 저장된 데이터는 영향받지 않았다고 밝힘"
+    },
+    {
+        "date":  "2026-12-31",
+        "url":  "https://x.com/DarioAmodei/status/2138418069097906601",
+        "summary":  "Anthropic CEO Dario Amodei가 이번 주 공격에 침해되지는 않았지만 보안을 훨씬 더 강화해야 한다며, 새해 최우선 과제를 보안으로 삼겠다고 밝힘"
+    },
+    {
         "date":  "2026-12-30",
         "url":  "https://x.com/TheHackersNews/status/2138102883245854910",
         "summary":  "Apache 재단이 공개 Syncope 데모(CVE-2026-149407)를 통해 침해돼 내부 시스템·백업·저장된 자격증명에 접근당했다고 The Hacker News가 전함"
