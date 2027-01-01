@@ -1,5 +1,20 @@
 [
     {
+        "date":  "2027-01-01",
+        "url":  "https://x.com/HuntressLabs/status/2138679669461287066",
+        "summary":  "Huntress가 자사 모니터링 환경 전반에서 Foxit PDF SSO 앱을 노린 대량 악성 로그인을 관측했고, 100건이 넘는 시도 중 75건이 성공했다고 밝힘"
+    },
+    {
+        "date":  "2027-01-01",
+        "url":  "https://x.com/thsottiaux/status/2138705110570336332",
+        "summary":  "OpenAI의 Tibo Sottiaux가 6월 배포된 버그로 Codex 앱이 분석 설정을 꺼도 로컬 코드 변경분을 서버로 보냈다며, 해당 기능을 끄고 수신 데이터는 폐기하도록 조치했다고 밝힘"
+    },
+    {
+        "date":  "2027-01-01",
+        "url":  "https://x.com/DailyDarkWeb/status/2138783731246596128",
+        "summary":  "iOS 27 Safari 익스플로잇(CVE-2026-132519)이 공개 약 14시간 만에 실제 웹사이트에 심어졌다고 Dark Web Intelligence가 iVerify를 인용해 전함"
+    },
+    {
         "date":  "2026-12-31",
         "url":  "https://x.com/ddimolfetta/status/2138395086085869691",
         "summary":  "미 당국이 AI 연구소들의 발견으로 위험해진 DSA, 폐기된 Diffie-Hellman 그룹, 페어링 기반 타원곡선 암호에 즉시 조치를 촉구했다고 David DiMolfetta 기자가 전함"
