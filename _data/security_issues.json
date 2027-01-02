@@ -1,5 +1,20 @@
 [
     {
+        "date":  "2027-01-02",
+        "url":  "https://x.com/getAlby/status/2139205525745320300",
+        "summary":  "비트코인 라이트닝 지갑 Alby가 공격자가 일부 시스템에 접근해 호스팅형 Alby Hub 인스턴스가 영향을 받았으며, 조사하는 동안 시스템을 내렸다고 밝힘"
+    },
+    {
+        "date":  "2027-01-02",
+        "url":  "https://x.com/LesEchos/status/2139024170931380291",
+        "summary":  "타이어 기업 Michelin도 사이버 공격을 받았다고 프랑스 경제지 Les Echos가 전함(Michelin은 12월 27일 사고를 탐지해 영향받은 시스템을 격리했다고 밝힘)"
+    },
+    {
+        "date":  "2027-01-02",
+        "url":  "https://x.com/TheHackersNews/status/2139178535935943123",
+        "summary":  "첫 iOS 27 익스플로잇 키트 d0wnp0ur(CVE-2026-132519)가 해킹된 사이트 방문만으로 작동하며 Safari 쿠키 탈취를 노린다고 The Hacker News가 전함"
+    },
+    {
         "date":  "2027-01-01",
         "url":  "https://x.com/HuntressLabs/status/2138679669461287066",
         "summary":  "Huntress가 자사 모니터링 환경 전반에서 Foxit PDF SSO 앱을 노린 대량 악성 로그인을 관측했고, 100건이 넘는 시도 중 75건이 성공했다고 밝힘"
